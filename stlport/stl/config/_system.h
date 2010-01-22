@@ -59,6 +59,9 @@
 #  elif defined (__HP_aCC)
 #    include <stl/config/_hpacc.h>
 #  endif
+#elif defined (ANDROID)
+#  include <stl/config/_android.h>
+#  include <stl/config/_gcc.h>
 #elif defined (linux) || defined (__linux__)
 #  include <stl/config/_linux.h>
 #  if defined (__BORLANDC__)

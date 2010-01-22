@@ -23,7 +23,6 @@
  * STLport installation.
  */
 
-
 /*==========================================================
  * User-settable macros that control compilation:
  *              Features selection
@@ -36,9 +35,7 @@
  * If you want iostreams, you have to compile library in ../build/lib
  * and supply resulting library at link time.
  */
-/*
 #define _STLP_NO_IOSTREAMS 1
-*/
 
 /*
  * Set _STLP_DEBUG to turn the "Debug Mode" on.
@@ -215,9 +212,7 @@
  * For the moment, this feature is only supported and implemented within STLport
  * by the Microsoft compilers.
  */
-/*
 #define _STLP_DONT_USE_AUTO_LINK 1
-*/
 
 /*
  * If you customize the STLport generated library names don't forget to give
