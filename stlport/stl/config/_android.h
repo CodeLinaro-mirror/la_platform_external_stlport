@@ -28,7 +28,7 @@
 #define _STLP_DONT_USE_PTHREAD_SPINLOCK 1
 
 // Do not enable thread support
-#define _NOTHREADS 1
+//#define _NOTHREADS 1
 
 // Little endian platform.
 #define _STLP_LITTLE_ENDIAN 1
